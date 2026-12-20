@@ -1,0 +1,15 @@
+.ipynb_checkpoints/
+__pycache__/
+*.zip
+01_datos/hyp3/
+01_datos/amenaza_mm_100k/
+02_mintpy/
+notebooks/*
+!notebooks/01_procesamiento_insar.ipynb
+!notebooks/02_procesamiento_gnss.ipynb
+!notebooks/03_integracion_gnss_insar.ipynb
+03_resultados/*
+!03_resultados/geotiff/
+!03_resultados/gnss/
+!03_resultados/integracion/
+!03_resultados/tablas/

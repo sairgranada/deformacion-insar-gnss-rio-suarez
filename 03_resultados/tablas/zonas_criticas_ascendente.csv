@@ -1,0 +1,37 @@
+ZDA,px,v_desc,C_desc,C_asc,v_pend,v_asc_esperada,px_asc,v_asc_medida,pct_construido,sector,municipio,cobertura,velocidad_mm_anio,signo_coincide
+ZDA-002,142,-31.5,-0.65,0.29,48.7,14.2,0,,0.0,Albania,Albania,Herbazal y pastos,-51.3,False
+ZDA-003,6,-30.7,-0.56,0.1,55.1,5.5,0,,0.0,Albania,Albania,Herbazal y pastos,-38.7,False
+ZDA-005,156,-30.5,-0.36,-0.06,85.8,-5.4,0,,0.0,Albania,Albania,Herbazal y pastos,-53.1,False
+ZDA-007,243,-31.5,-0.59,0.09,53.5,4.9,0,,0.0,Albania,Albania,Herbazal y pastos,-47.1,False
+ZDA-009,9,-28.1,-0.42,-0.2,67.2,-13.8,0,,0.0,Albania,Albania,Herbazal y pastos,-42.3,False
+ZDA-015,109,-31.4,-0.42,-0.1,75.0,-7.6,0,,0.0,Albania,Albania,Herbazal y pastos,-44.6,False
+ZDA-021,67,24.2,0.37,-0.43,64.9,-28.1,66,1.6,7.5,Puente Nacional,Barbosa,Bosque,25.4,False
+ZDA-039,11,24.2,0.31,-0.64,77.2,-49.5,10,4.0,0.0,Vélez y Chipatá,Bolívar,Bosque,21.9,False
+ZDA-045,5,25.4,0.38,-0.59,67.6,-39.8,2,-20.9,0.0,Vélez y Chipatá,Chipatá,Herbazal y pastos,25.6,True
+ZDA-046,12,24.0,0.45,-0.63,53.3,-33.7,5,-37.8,0.0,Vélez y Chipatá,Chipatá,Herbazal y pastos,28.3,True
+ZDA-049,10,27.4,0.47,-0.6,57.9,-34.8,1,-2.4,0.0,Vélez y Chipatá,Chipatá,Bosque,26.5,True
+ZDA-050,5,23.1,0.32,-0.54,72.2,-38.8,0,,0.0,Vélez y Chipatá,Chipatá,Herbazal y pastos,25.4,False
+ZDA-052,20,25.6,0.37,-0.59,69.5,-40.9,0,,0.0,Vélez y Chipatá,Chipatá,Herbazal y pastos,27.0,False
+ZDA-064,13,35.0,0.33,-0.73,105.2,-77.3,7,-1.9,0.0,Galán,Galán,Bosque,38.5,True
+ZDA-065,16,-27.0,-0.5,0.03,53.6,1.8,14,2.9,0.0,Zonas aisladas,Guadalupe,Herbazal y pastos,-44.8,True
+ZDA-070,41,-40.5,-0.59,0.36,68.7,24.5,35,8.4,0.0,Vélez y Chipatá,Guavatá,Herbazal y pastos,-47.8,True
+ZDA-087,27,-25.1,-0.52,0.15,48.1,7.2,18,-1.1,0.0,Zonas aisladas,Gámbita,Bosque,-36.0,False
+ZDA-097,6,25.0,0.45,-0.62,55.1,-34.5,0,,0.0,Albania,Jesús Maria,Bosque,20.7,False
+ZDA-108,11,-23.7,-0.38,0.14,62.4,9.0,3,-30.2,0.0,Zonas aisladas,Oiba,Herbazal y pastos,-37.9,False
+ZDA-117,32,37.8,0.3,-0.67,125.2,-84.0,7,-14.3,0.0,Galán,Palmar,Herbazal y pastos,50.9,True
+ZDA-128,50,-24.0,-0.6,0.43,40.2,17.1,27,0.5,0.0,Puente Nacional,Puente Nacional,Bosque,-34.8,True
+ZDA-131,51,-24.5,-0.66,0.32,37.2,12.0,36,8.1,0.0,Puente Nacional,Puente Nacional,Bosque,-38.2,True
+ZDA-137,10,-26.2,-0.54,0.05,48.6,2.6,7,-5.8,0.0,Albania,Puente Nacional,Bosque,-61.9,False
+ZDA-138,35,-30.1,-0.45,-0.02,67.0,-1.4,20,-5.1,0.0,Puente Nacional,Puente Nacional,Herbazal y pastos,-44.4,True
+ZDA-145,12,21.8,0.43,-0.54,50.4,-27.0,12,-11.4,0.0,Albania,Puente Nacional,Herbazal y pastos,18.5,True
+ZDA-151,12,-29.4,-0.55,0.12,53.3,6.4,1,13.5,0.0,Zonas aisladas,Suaita,Herbazal y pastos,-51.6,True
+ZDA-166,7,-24.7,-0.51,0.05,48.1,2.3,0,,0.0,Zonas aisladas,Suaita,Bosque,-45.4,False
+ZDA-171,5,22.6,0.44,-0.63,51.6,-32.3,0,,0.0,Zonas aisladas,Sucre,Bosque,19.0,False
+ZDA-184,24,-30.1,-0.61,0.38,49.1,18.5,21,4.5,0.0,Vélez y Chipatá,Vélez,Herbazal y pastos,-44.8,True
+ZDA-186,55,-25.2,-0.5,0.32,50.0,15.8,45,-5.4,0.0,Vélez y Chipatá,Vélez,Herbazal y pastos,-39.6,False
+ZDA-188,53,23.4,0.35,-0.56,67.1,-37.7,53,-0.7,5.7,Vélez y Chipatá,Vélez,Bosque,23.0,True
+ZDA-189,25,22.6,0.35,-0.63,64.8,-40.9,25,-0.6,0.0,Vélez y Chipatá,Vélez,Bosque,19.6,True
+ZDA-190,44,-32.9,-0.67,0.36,48.8,17.3,42,4.3,0.0,Vélez y Chipatá,Vélez,Herbazal y pastos,-46.0,True
+ZDA-279,18,-27.4,-0.44,0.35,62.1,21.5,7,-16.8,0.0,Puente Nacional,Moniquirá,Bosque,-44.0,False
+ZDA-288,18,-23.3,-0.45,0.01,51.9,0.4,17,-3.3,0.0,Zonas aisladas,Moniquirá,Herbazal y pastos,-39.0,False
+ZDA-289,28,28.7,0.43,-0.52,66.1,-34.5,1,-14.4,0.0,Puente Nacional,Moniquirá,Bosque,24.1,True

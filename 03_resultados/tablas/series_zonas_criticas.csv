@@ -1,0 +1,37 @@
+ZDA,sector,municipio,cuadro,pixeles,area_ha,velocidad_mm_anio,acumulado_dic2025_mm,acumulado_final_mm,unidad_geologica,cobertura,tipo,orientacion,simma,amenaza
+ZDA-137,Albania,Puente Nacional,F572,10,6.4,-61.9,-204.4,-49.7,Kis,Bosque,Deslizamiento lento,noroccidente,0,Alta
+ZDA-005,Albania,Albania,F572,156,99.8,-53.1,-205.0,-259.8,Qc,Herbazal y pastos,Deslizamiento lento,norte,0,Muy alta
+ZDA-002,Albania,Albania,F572,142,90.9,-51.3,-206.2,-259.8,"Qc, Kip",Herbazal y pastos,Reptación,noroccidente,0,Muy alta
+ZDA-007,Albania,Albania,F572,243,155.5,-47.1,-186.3,-255.9,Qc,Herbazal y pastos,Deslizamiento lento,noroccidente,1,Muy alta
+ZDA-015,Albania,Albania,F572,109,69.8,-44.6,-174.5,-238.1,"Qc, Kis",Herbazal y pastos,Deslizamiento lento,norte,0,Alta
+ZDA-009,Albania,Albania,F572,9,5.8,-42.3,-169.3,-229.5,Kit,Herbazal y pastos,Deslizamiento lento,norte,1,Alta
+ZDA-003,Albania,Albania,F572,6,3.8,-38.7,-158.7,-211.0,Kit,Herbazal y pastos,Reptación,noroccidente,0,Alta
+ZDA-145,Albania,Puente Nacional,F572,12,7.7,18.5,62.8,59.0,Ksch,Herbazal y pastos,Reptación,suroriente,0,Alta
+ZDA-097,Albania,Jesús Maria,F572,6,3.8,20.7,84.7,82.9,Kip,Bosque,Reptación,oriente,0,Alta
+ZDA-064,Galán,Galán,F567,13,8.3,38.5,156.0,6.1,Kip,Bosque,Deslizamiento lento,oriente,0,Alta
+ZDA-117,Galán,Palmar,F567,32,20.4,50.9,181.2,-15.2,Kip,Herbazal y pastos,Deslizamiento lento,nororiente,0,Alta
+ZDA-138,Puente Nacional,Puente Nacional,F572,35,22.4,-44.4,-168.3,-170.6,Kis,Herbazal y pastos,Deslizamiento lento,norte,0,Alta
+ZDA-279,Puente Nacional,Moniquirá,F572,18,11.5,-44.0,-178.0,-106.0,Kip,Bosque,Deslizamiento lento,suroccidente,0,Alta
+ZDA-131,Puente Nacional,Puente Nacional,F572,51,32.6,-38.2,-150.5,-182.0,Kis,Bosque,Deslizamiento lento,occidente,0,Alta
+ZDA-128,Puente Nacional,Puente Nacional,F572,50,32.0,-34.8,-129.1,-136.0,Kit,Bosque,Reptación,occidente,0,Alta
+ZDA-289,Puente Nacional,Moniquirá,F572,28,17.9,24.1,107.4,114.6,Kip,Bosque,Deslizamiento lento,oriente,0,Alta
+ZDA-021,Puente Nacional,Barbosa,F572,67,42.9,25.4,105.9,34.4,Qc,Bosque,Deslizamiento lento,suroriente,0,Alta
+ZDA-070,Vélez y Chipatá,Guavatá,F572,41,26.2,-47.8,-186.5,-250.5,"Kip, Qc",Herbazal y pastos,Deslizamiento lento,noroccidente,0,Alta
+ZDA-190,Vélez y Chipatá,Vélez,F572,44,28.2,-46.0,-179.3,-214.2,Kip,Herbazal y pastos,Deslizamiento lento,occidente,0,Alta
+ZDA-184,Vélez y Chipatá,Vélez,F572,24,15.4,-44.8,-169.8,-208.2,Kit,Herbazal y pastos,Deslizamiento lento,suroccidente,0,Alta
+ZDA-186,Vélez y Chipatá,Vélez,F572,55,35.2,-39.6,-151.4,-184.1,Kit,Herbazal y pastos,Deslizamiento lento,suroccidente,0,Alta
+ZDA-189,Vélez y Chipatá,Vélez,F572,25,16.0,19.6,74.2,43.9,Kip,Bosque,Deslizamiento lento,oriente,1,Alta
+ZDA-039,Vélez y Chipatá,Bolívar,F572,11,7.0,21.9,77.9,70.8,Kir,Bosque,Deslizamiento lento,suroriente,0,Alta
+ZDA-188,Vélez y Chipatá,Vélez,F572,53,34.0,23.0,88.0,60.6,Kip,Bosque,Deslizamiento lento,oriente,0,Alta
+ZDA-050,Vélez y Chipatá,Chipatá,F572,5,3.2,25.4,105.0,111.4,Qc,Herbazal y pastos,Reptación,nororiente,0,Muy alta
+ZDA-045,Vélez y Chipatá,Chipatá,F572,5,3.2,25.6,106.4,96.5,Kip,Herbazal y pastos,Reptación,oriente,0,Alta
+ZDA-049,Vélez y Chipatá,Chipatá,F572,10,6.4,26.5,107.7,90.1,Kip,Bosque,Reptación,oriente,0,Alta
+ZDA-052,Vélez y Chipatá,Chipatá,F572,20,12.8,27.0,116.1,119.7,Qc,Herbazal y pastos,Deslizamiento lento,nororiente,0,Muy alta
+ZDA-046,Vélez y Chipatá,Chipatá,F572,12,7.7,28.3,125.2,122.7,Kip,Herbazal y pastos,Reptación,oriente,0,Alta
+ZDA-151,Zonas aisladas,Suaita,F572,12,7.7,-51.6,-214.9,-318.6,Kit,Herbazal y pastos,Reptación,noroccidente,0,Alta
+ZDA-166,Zonas aisladas,Suaita,F572,7,4.5,-45.4,-158.3,-182.1,Kip,Bosque,Deslizamiento lento,noroccidente,0,Alta
+ZDA-065,Zonas aisladas,Guadalupe,F572,16,10.2,-44.8,-205.9,-265.9,Kis,Herbazal y pastos,Deslizamiento lento,noroccidente,0,Alta
+ZDA-288,Zonas aisladas,Moniquirá,F572,18,11.5,-39.0,-130.3,-133.7,Kic,Herbazal y pastos,Reptación,noroccidente,0,Alta
+ZDA-108,Zonas aisladas,Oiba,F572,11,7.0,-37.9,-139.0,-221.3,Qc,Herbazal y pastos,Deslizamiento lento,noroccidente,0,Alta
+ZDA-087,Zonas aisladas,Gámbita,F572,27,17.3,-36.0,-122.6,-145.1,"Kir, Kic",Bosque,Reptación,suroccidente,0,Alta
+ZDA-171,Zonas aisladas,Sucre,F572,5,3.2,19.0,54.2,66.9,Kir,Bosque,Deslizamiento lento,oriente,0,Alta
